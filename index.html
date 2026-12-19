@@ -177,6 +177,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
   <div>
    <h2>Pay-4-You: we cover it, you settle up later</h2>
    <p class="lede">Need groceries, supplies or a bill paid before payday? We pay the store for you and you repay us on the plan that suits you. Choose <b>Pay Myself</b> instead and you pay the store directly and only our base fee.</p>
+   <p style="background:rgba(14,13,11,.9);color:var(--gold2);border-radius:14px;padding:14px 18px;font-size:15px;margin:0 0 22px"><b style="color:var(--ink)">Who can use Pay-4-You?</b> Pay-4-You is open to returning clients who have completed at least 5 orders with EXXEON. Newer clients may be considered in special circumstances, at EXXEON's discretion.</p>
    <a class="btn" style="background:#0E0D0B;color:var(--gold2)" href="#calculator">Work out my total</a>
   </div>
   <div class="plans">
@@ -204,7 +205,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
    <div class="fee"><span>$1,000.01 – $2,000</span><strong class="gold">$250</strong></div>
    <div class="fee"><span>$2,000.01 – $3,000</span><strong class="gold">$350</strong></div>
   </div>
-  <p class="small">Pay-4-You adds the repayment percentage on the order value and is capped at $3,000 per order for regular clients. Need more? Ask about corporate packages. Orders over $3,000 are confirmed at booking. Bill payments, financial errands or high-risk tasks may carry extra security fees, which we always quote before we start.</p>
+  <p class="small">Pay-4-You adds the repayment percentage on the order value and is capped at $3,000 per order for regular clients, and is available after 5 completed orders or in special circumstances approved by EXXEON. Need more? Ask about corporate packages. Orders over $3,000 are confirmed at booking. Bill payments, financial errands or high-risk tasks may carry extra security fees, which we always quote before we start.</p>
  </div>
 </section>
 
@@ -253,6 +254,7 @@ textarea{resize:vertical}
       <option value="monthly">Monthly (+32%), min $1,500</option>
      </select>
      <p class="hint" id="planHint"></p>
+     <p class="hint">Pay-4-You is available after 5 completed orders, or in special circumstances approved by EXXEON.</p>
     </div>
     <div class="field">
      <label for="task">What do you need done? <span style="color:var(--mute);font-weight:400">(optional)</span></label>
@@ -389,7 +391,7 @@ footer a{color:var(--mute);text-decoration:none}footer a:hover{color:var(--gold2
    </details>
    <details id="terms"><summary>Terms of service</summary>
     <h5>Fees</h5><p>A base service fee applies by order value: $150 up to $1,000; $250 from $1,000.01 to $2,000; $350 from $2,000.01 to $3,000. Orders over $3,000 are priced at booking. All prices are in TTD.</p>
-    <h5>Pay-4-You</h5><p>Repayment adds a percentage of the order value: Immediate 8%, Fortnightly 22% (due 14 days after completion) or Monthly 32% (due 30 days after completion). Fortnightly and Monthly plans require an order of $1,500 or more. Pay-4-You is capped at $3,000 per order for regular clients, subject to your credit limit and no overdue balance. Late payment fees may apply to overdue accounts.</p>
+    <h5>Pay-4-You</h5><p>Repayment adds a percentage of the order value: Immediate 8%, Fortnightly 22% (due 14 days after completion) or Monthly 32% (due 30 days after completion). Fortnightly and Monthly plans require an order of $1,500 or more. Pay-4-You is capped at $3,000 per order for regular clients, subject to your credit limit and no overdue balance. Late payment fees may apply to overdue accounts. Pay-4-You is available only to clients who have completed at least 5 orders with EXXEON, or in special circumstances approved by EXXEON at its sole discretion; approval is never guaranteed.</p>
     <h5>Service limits</h5><p>Hours are Mon–Sat 9am–6pm and Sunday 6am–12pm, and may change on holidays. Hotspot areas use a secure, agreed pickup point. We may decline tasks that pose safety risks, and high-value transactions may need extra verification.</p>
     <h5>Your responsibilities</h5><p>Give accurate instructions, pay as agreed, treat our team with respect and follow applicable laws.</p>
     <h5>Liability and cancellations</h5><p>Our liability is limited to the value of the services provided, and we are not liable for delays beyond our control. Give reasonable notice to cancel; same-day cancellations may carry a fee. Recurring services can be paused or cancelled at any time. These terms are governed by the laws of Trinidad &amp; Tobago and may be updated, with changes posted here.</p>
@@ -430,6 +432,7 @@ document.getElementById('svcSel').innerHTML+=svcs.map(s=>`<option>${s[1].replace
 const faqs=[
  ['How do I book?','Send us a WhatsApp at 468-2899 with what you need, where and when. We reply with a quote, and once you confirm, a runner takes the job.'],
  ['What is Pay-4-You?','We pay the store or bill for you, and you repay the order value plus our base fee and a repayment percentage: 8% Immediate, 22% Fortnightly or 32% Monthly. The longer plans need an order of $1,500 or more, and Pay-4-You is capped at $3,000 per order for regular clients.'],
+ ['Who qualifies for Pay-4-You?','Pay-4-You is for returning clients who have completed at least 5 orders with us. If you are newer and have a special need, message us on WhatsApp: we consider special circumstances case by case.'],
  ['What do I need for Pay-4-You?','Complete our short new client sign-up. We record your ID type and the last four digits only, and check your physical ID on your first Pay-4-You order.'],
  ['When is payment due?','Immediate is due when the job is completed. Fortnightly is due 14 days after completion and Monthly 30 days after. If you pay the store yourself, you pay only our base fee.'],
  ['Which areas do you cover?','We serve clients across Trinidad & Tobago. For safety, clients in hotspot areas collect at a secure, agreed location.'],
