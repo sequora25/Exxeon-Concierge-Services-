@@ -3,5 +3,5 @@
 Website for EXXEON Concierge Services, Trinidad & Tobago. Static site served by GitHub Pages.
 
 - `index.html` - main site
-- `onboarding.html` - new client sign-up (add)
+- New client sign-up: Tally form https://tally.so/r/2jk9YD
 - `exxeon-logo-crisp-large.png` - logo (add)
